@@ -11,8 +11,9 @@
 /.phpunit.cache
 /.vscode
 /.zed
-/auth.json
+/auth.jsonw
 /node_modules
+/frontend/node_modules
 /public/build
 /public/hot
 /public/storage
